@@ -1,0 +1,112 @@
+[
+    {
+        "name": "users.view",
+        "label": "Ver usuarios",
+        "guard_name": "web"
+    },
+    {
+        "name": "users.create",
+        "label": "Crear usuarios",
+        "guard_name": "web"
+    },
+    {
+        "name": "users.update",
+        "label": "Editar usuarios",
+        "guard_name": "web"
+    },
+    {
+        "name": "users.delete",
+        "label": "Eliminar usuarios",
+        "guard_name": "web"
+    },
+    {
+        "name": "roles.view",
+        "label": "Ver roles",
+        "guard_name": "web"
+    },
+    {
+        "name": "roles.create",
+        "label": "Crear roles",
+        "guard_name": "web"
+    },
+    {
+        "name": "roles.update",
+        "label": "Editar roles",
+        "guard_name": "web"
+    },
+    {
+        "name": "roles.delete",
+        "label": "Eliminar roles",
+        "guard_name": "web"
+    },
+    {
+        "name": "projects.view",
+        "label": "Ver proyectos",
+        "guard_name": "web"
+    },
+    {
+        "name": "projects.create",
+        "label": "Crear proyectos",
+        "guard_name": "web"
+    },
+    {
+        "name": "projects.update",
+        "label": "Editar proyectos",
+        "guard_name": "web"
+    },
+    {
+        "name": "projects.delete",
+        "label": "Eliminar proyectos",
+        "guard_name": "web"
+    },
+    {
+        "name": "tasks.view",
+        "label": "Ver tareas",
+        "guard_name": "web"
+    },
+    {
+        "name": "tasks.create",
+        "label": "Crear tareas",
+        "guard_name": "web"
+    },
+    {
+        "name": "tasks.update",
+        "label": "Editar tareas",
+        "guard_name": "web"
+    },
+    {
+        "name": "tasks.delete",
+        "label": "Eliminar tareas",
+        "guard_name": "web"
+    },
+    {
+        "name": "tasks.assign",
+        "label": "Asignar tareas",
+        "guard_name": "web"
+    },
+    {
+        "name": "tasks.change-status",
+        "label": "Cambiar estado de tareas",
+        "guard_name": "web"
+    },
+    {
+        "name": "reports.view",
+        "label": "Ver reportes",
+        "guard_name": "web"
+    },
+    {
+        "name": "reports.export",
+        "label": "Exportar reportes",
+        "guard_name": "web"
+    },
+    {
+        "name": "settings.view",
+        "label": "Ver configuracion",
+        "guard_name": "web"
+    },
+    {
+        "name": "settings.update",
+        "label": "Actualizar configuracion",
+        "guard_name": "web"
+    }
+]
