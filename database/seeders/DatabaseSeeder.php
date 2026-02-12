@@ -1,9 +1,6 @@
 <?php
 
 namespace Database\Seeders;
-
-use Database\Seeders\PermissionSeeder;
-// use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
 class DatabaseSeeder extends Seeder
@@ -15,6 +12,7 @@ class DatabaseSeeder extends Seeder
     {
         $this->call([
             PermissionSeeder::class,
+            RoleSeeder::class,
         ]);
     }
 }

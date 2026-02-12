@@ -1,0 +1,32 @@
+[
+    {
+        "name": "super-admin",
+        "label": "Super Administrador",
+        "description": "Acceso total al sistema sin restricciones."
+    },
+    {
+        "name": "admin",
+        "label": "Administrador",
+        "description": "Gestiona usuarios, roles y configuraciones avanzadas."
+    },
+    {
+        "name": "manager",
+        "label": "Jefe / Coordinador",
+        "description": "Gestiona proyectos, tareas y reportes."
+    },
+    {
+        "name": "analyst",
+        "label": "Analista",
+        "description": "Puede ver y generar reportes, acceder a datos clave."
+    },
+    {
+        "name": "developer",
+        "label": "Desarrollador",
+        "description": "Ejecuta operaciones básicas del sistema haciendo comentario y escribiendo tareas."
+    },
+    {
+        "name": "guest",
+        "label": "Invitado",
+        "description": "Acceso restringido solo a lectura."
+    }
+]
