@@ -1,6 +1,8 @@
 <?php
 
 namespace Database\Seeders;
+use Database\Seeders\PermissionSeeder;
+use Database\Seeders\RoleSeeder;
 use Illuminate\Database\Seeder;
 
 class DatabaseSeeder extends Seeder
